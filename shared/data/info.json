@@ -1,0 +1,199 @@
+{
+  "longitude": 73.05899749999999,
+  "input_id": "6a1218be-2337-465a-b9ed-01fe718fdbc4",
+  "link": "https://www.google.com/maps/place/Neem+Tree+Spa+And+Salon/data=!4m7!3m6!1s0x38dfbfa0c61f5539:0x706b70a9e9fef71!8m2!3d33.7214875!4d73.0589975!16s%2Fg%2F11c1p5z1zh!19sChIJOVUfxqC_3zgRce-fngq3Bgc?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "506293264364597105",
+  "title": "Neem Tree Spa And Salon",
+  "categories": [
+    "Spa"
+  ],
+  "category": "Spa",
+  "address": "P3C5+HHX Neem Tree Spa And Salon, F-7 Markaz F 7 Markaz F-7, Islamabad, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "11 AM–9 PM"
+    ],
+    "Monday": [
+      "11 AM–9 PM"
+    ],
+    "Saturday": [
+      "11 AM–9 PM"
+    ],
+    "Sunday": [
+      "11 AM–9 PM"
+    ],
+    "Thursday": [
+      "11 AM–9 PM"
+    ],
+    "Tuesday": [
+      "11 AM–9 PM"
+    ],
+    "Wednesday": [
+      "11 AM–9 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 51 8441299",
+  "plus_code": "",
+  "review_count": 202,
+  "review_rating": 4.1,
+  "reviews_per_rating": {
+    "1": 24,
+    "2": 10,
+    "3": 17,
+    "4": 25,
+    "5": 126
+  },
+  "latitude": 33.721487499999995,
+  "longtitude": 73.05899749999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WivNe7dEZr5Atdn56zuwDOdCjg-ylsIZhXTZj70-4iwnP8fltUOteZIPXxNypeMIMfxGrw_sRBMsb-bWuYZhYtZWNNQyha1kBy_zAn1OFM2lzV4jxHXGQXB_Wg-c4wM8ffwo84=w408-h544-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x38dfbfa0c61f5539:0x706b70a9e9fef71",
+  "street_view_url": "",
+  "place_id": "ChIJOVUfxqC_3zgRce-fngq3Bgc",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "",
+    "name": "Neem Tree Spa And Salon (Owner)",
+    "link": ""
+  },
+  "complete_address": {
+    "borough": "F-7 Markaz F 7 Markaz F-7",
+    "street": "P3C5+HHX",
+    "city": "Islamabad",
+    "postal_code": "",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible restroom",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Baserah Khan",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIldJTteCTZFL-yFMgoQ_Yp_-mTl8myWYFJKePsMwhnVfVEjw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "An absolute must-visit when in Islamabad. I had an excellent experience — the service was outstanding, and the staff were exceptionally courteous and professional. A special mention to Sanya, who went above and beyond to make me feel truly valued and pampered. Her attention to detail and care made the entire experience feel like a true VIP treatment from start to finish .",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5dVdIRjVTVFpqU2sxQ1YyMUljVzlyTm1WbmJXYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/102516560795137993807/reviews?hl=en-US",
+      "posted_at_unix_micros": 1760286509804906,
+      "updated_at_unix_micros": 1760286509804906,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "An absolute must-visit when in Islamabad. I had an excellent experience — the service was outstanding, and the staff were exceptionally courteous and professional. A special mention to Sanya, who went above and beyond to make me feel truly valued and pampered. Her attention to detail and care made the entire experience feel like a true VIP treatment from start to finish .",
+      "text_translated": "",
+      "published_at": "2025-10-12T16:28:29.804906Z"
+    },
+    {
+      "Name": "Tanira Ebru Bhatti",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXdOwayESRW-WiKDydFXLzFj4-Ai0mf606mubkFLHgY8rz0yIJ6=s120-c-rp-mo-br100",
+      "Rating": 4,
+      "Description": "Got a 90 minute deep tissue massage by Rimsha who was lovely and did a very good job! She gave me very good recommendations too. The only reason I’ve given 4 is I think the room and massage bed could’ve been a bit more better, the bed kept squeaking as I was trying to relax. But over all very good!",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25abldubGZlVGQyY25wRVF6UmFUREY1VG5ocVlrRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 4,
+      "author_url": "https://www.google.com/maps/contrib/116387625032484963633/reviews?hl=en-US",
+      "posted_at_unix_micros": 1761056458298860,
+      "updated_at_unix_micros": 1761056458298860,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Got a 90 minute deep tissue massage by Rimsha who was lovely and did a very good job! She gave me very good recommendations too. The only reason I’ve given 4 is I think the room and massage bed could’ve been a bit more better, the bed kept squeaking as I was trying to relax. But over all very good!",
+      "text_translated": "",
+      "published_at": "2025-10-21T14:20:58.29886Z"
+    },
+    {
+      "Name": "Asad Abbas",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKHgq1ImbQKlmYyVx999HkR_WjswaT5ivlWWcLgJYXQh3kb9g=s120-c-rp-mo-br100",
+      "Rating": 3,
+      "Description": "I visited the place after a long time. The ambiance and environment are great. Fitting for a centre like this. However the staff's appearance didn't meet expectations – they lacked the polish of typical masseuses. Perhaps they could benefit from hiring younger, more presentable staff. Overall it was a great experience.",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnTUNZcE82b1FREAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 3,
+      "author_url": "https://www.google.com/maps/contrib/113336024970388670508/reviews?hl=en-US",
+      "posted_at_unix_micros": 1746103614886037,
+      "updated_at_unix_micros": 1746103614886037,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I visited the place after a long time. The ambiance and environment are great. Fitting for a centre like this. However the staff's appearance didn't meet expectations – they lacked the polish of typical masseuses. Perhaps they could benefit from hiring younger, more presentable staff. Overall it was a great experience.",
+      "text_translated": "",
+      "published_at": "2025-05-01T12:46:54.886037Z"
+    },
+    {
+      "Name": "Haamad",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocI4XgTLBGsgnC8a_Jq9P5rsqPcdqVj8glcrMn-1EY2nPLThkg=s120-c-rp-mo-br100",
+      "Rating": 1,
+      "Description": "I visited Neem tree about 8 years.at that time Neem tree was brand fully professional worth paying amount that they charge, I am talking about massage service almost same service hotel chain in Rawalpindi and Islamabad\nNow from last few months the standard of Neem tree is deteriorating very fast reason behind induction of some purely non professional they are going money they don't KNOW THE DIFFERENCE BETWEEN HALAL AND HARAM.\nI feel sorry for Neem tree, Owner is great laddy feel sorry for her as well.",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20weGJYRnhNelJTVkdSRGFFeExOVWxQYTBkS2NIYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/106964990922309883117/reviews?hl=en-US",
+      "posted_at_unix_micros": 1760708187802369,
+      "updated_at_unix_micros": 1760708187802369,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I visited Neem tree about 8 years.at that time Neem tree was brand fully professional worth paying amount that they charge, I am talking about massage service almost same service hotel chain in Rawalpindi and Islamabad\nNow from last few months the standard of Neem tree is deteriorating very fast reason behind induction of some purely non professional they are going money they don't KNOW THE DIFFERENCE BETWEEN HALAL AND HARAM.\nI feel sorry for Neem tree, Owner is great laddy feel sorry for her as well.",
+      "text_translated": "",
+      "published_at": "2025-10-17T13:36:27.802369Z"
+    },
+    {
+      "Name": "Pak Housing Scheme DG Khan",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUiVnMUHJV1Oy1Ezo9iY7D2ck2vSlNsIZQ7jdcB-Tq7wrPJ7sSn=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Probably the best ever experience of massage in Pakistan, highly recommended, Philippines are expert in complete body massage, best return of money",
+      "Images": [
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WjKd2NpYsROMFxH0jXLeRk5gnUmuBxgNvYvokj8rw4we4hIAgVOle7Pc2s1U2iOmmIJZsaOweU960wqNRzeibxiY8jUVq8LyFNVFRDm1GgnUvOJ9aIr5uOqaC2dLJQh0QQvk5C3=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WhXcmkrLqMOxXkq8VMJleeyH7A7TjDa8hL892ucrkcckFb9hmFiESSwYiPbEvEfp4V9hb3OZ2Y0eQehAWx4LwLqdFgA5kwqRT-VYfpjqwF1VneAoY6X5LBc2yKbo8rE8DKRlaIERg=k-no"
+      ],
+      "When": "7 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNvLS1qRVV3EAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/104377780565249157917/reviews?hl=en-US",
+      "posted_at_unix_micros": 1551541949701836,
+      "updated_at_unix_micros": 1551541949701836,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Probably the best ever experience of massage in Pakistan, highly recommended, Philippines are expert in complete body massage, best return of money",
+      "text_translated": "",
+      "published_at": "2019-03-02T15:52:29.701836Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
